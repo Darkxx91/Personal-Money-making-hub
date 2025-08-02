@@ -1,0 +1,11 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+    <h2>Money Making Methods</h2>
+    <p>Here you will find a list of 64 methods to make money.</p>
+    <ul>
+        {% for method in methods %}
+            <li>{{ method }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

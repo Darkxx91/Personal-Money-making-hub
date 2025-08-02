@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Money Making Machine Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Personal Money Making Machine Hub</h1>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+    <div id="ai-helper">
+        <p><strong>AI Helper:</strong> How can I help you today?</p>
+    </div>
+        <p>&copy; 2024 Your Name</p>
+    </footer>
+</body>
+</html>
